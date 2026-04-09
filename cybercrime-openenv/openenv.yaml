@@ -1,0 +1,7 @@
+name: cybercrime-openenv
+version: 1.0
+description: Autonomous RL environment for cybercrime investigation.
+tags:
+  - openenv
+  - rl
+  - cybercrime

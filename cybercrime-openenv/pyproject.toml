@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybercrime-openenv"
+version = "1.0.0"
+description = "Autonomous Cybercrime Investigation Gym Environment"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "gymnasium",
+    "pydantic",
+    "streamlit",
+    "openai",
+    "requests"
+]
